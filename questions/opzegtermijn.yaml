@@ -1,0 +1,21 @@
+category: Opzegtermijn
+questions:
+  - id: opz-001
+    question: "Wat is mijn wettelijke opzegtermijn als werknemer?"
+    notes: "Voor werknemer wettelijk 1 maand, tenzij CAO/contract anders bepaalt (max 6 maanden)."
+
+  - id: opz-002
+    question: "Wat is de opzegtermijn voor de werkgever bij een dienstverband van 8 jaar?"
+    notes: "Werkgever: <5 jaar = 1 maand, 5-10 jaar = 2 maanden, 10-15 jaar = 3 maanden, 15+ = 4 maanden."
+
+  - id: opz-003
+    question: "Mag de opzegtermijn in de arbeidsovereenkomst korter zijn dan de wettelijke?"
+    notes: "Verkorten kan alleen bij CAO; in individueel contract niet onder wettelijk minimum voor werkgever."
+
+  - id: opz-004
+    question: "Per welke datum moet ik opzeggen om aan de opzegtermijn te voldoen?"
+    notes: "Hoofdregel: opzeggen tegen het einde van de maand, tenzij anders in CAO/contract."
+
+  - id: opz-005
+    question: "Geldt er een opzegtermijn tijdens de proeftijd?"
+    notes: "Nee, in proeftijd kan beide partijen per direct opzeggen zonder termijn."

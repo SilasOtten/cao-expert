@@ -1,0 +1,21 @@
+category: Proeftijd
+questions:
+  - id: prt-001
+    question: "Hoe lang mag een proeftijd maximaal zijn bij een contract van 1 jaar?"
+    notes: "Max 1 maand bij contract korter dan 2 jaar; bij contract van precies 6 maanden of korter is proeftijd nietig."
+
+  - id: prt-002
+    question: "Mag een proeftijd worden afgesproken bij een contract van 5 maanden?"
+    notes: "Nee, bij een contract van 6 maanden of korter is een proeftijd nietig."
+
+  - id: prt-003
+    question: "Hoe lang mag de proeftijd zijn bij een contract voor onbepaalde tijd?"
+    notes: "Maximaal 2 maanden."
+
+  - id: prt-004
+    question: "Moet een proeftijd schriftelijk worden vastgelegd?"
+    notes: "Ja, schriftelijkheidsvereiste; mondeling is nietig."
+
+  - id: prt-005
+    question: "Mag ik tijdens proeftijd ontslagen worden zonder reden?"
+    notes: "Ja, beide partijen kunnen direct opzeggen zonder opzegtermijn of reden, ook tijdens ziekte (geen opzegverbod)."

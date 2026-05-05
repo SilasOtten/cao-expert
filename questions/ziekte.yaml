@@ -1,0 +1,21 @@
+category: Ziekte
+questions:
+  - id: ziek-001
+    question: "Hoeveel procent loon krijg ik in het eerste ziektejaar?"
+    notes: "Wettelijk minimaal 70% (en niet minder dan WML in eerste jaar); veel CAO's vullen aan tot 100%."
+
+  - id: ziek-002
+    question: "Hoeveel procent loon krijg ik in het tweede ziektejaar?"
+    notes: "Wettelijk 70%, geen WML-ondergrens meer; CAO's vaak 70-90%."
+
+  - id: ziek-003
+    question: "Hoe lang ben ik beschermd tegen ontslag bij ziekte?"
+    notes: "104 weken loondoorbetalingsplicht; opzegverbod tijdens ziekte (tenzij ziekte na ontslagaanvraag)."
+
+  - id: ziek-004
+    question: "Wat is een wachtdag en mogen werkgevers die toepassen?"
+    notes: "Wachtdag = onbetaalde 1e ziektedag, alleen toegestaan als CAO/contract dit expliciet bepaalt; max 2 dagen per ziektegeval."
+
+  - id: ziek-005
+    question: "Wat is de Wet Verbetering Poortwachter?"
+    notes: "Verplichte stappen werkgever en werknemer in eerste 104 weken van ziekte (probleemanalyse, plan van aanpak, re-integratie)."

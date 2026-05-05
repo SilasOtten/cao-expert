@@ -1,0 +1,21 @@
+category: Vakantie
+questions:
+  - id: vak-001
+    question: "Hoeveel wettelijke vakantiedagen heb ik bij een 32-urige werkweek?"
+    notes: "Wettelijk minimum is 4x de wekelijkse arbeidsduur per jaar; bij 32 uur dus 128 uur ≈ 16 dagen."
+
+  - id: vak-002
+    question: "Hoe lang blijven mijn wettelijke vakantiedagen geldig?"
+    notes: "Wettelijke dagen vervallen 6 maanden na het opbouwjaar (1 juli), tenzij werknemer redelijkerwijs niet kon opnemen."
+
+  - id: vak-003
+    question: "Hoe lang blijven bovenwettelijke vakantiedagen geldig?"
+    notes: "Bovenwettelijke dagen verjaren na 5 jaar."
+
+  - id: vak-004
+    question: "Mag mijn werkgever zelf bepalen wanneer ik vakantie opneem?"
+    notes: "Werkgever stelt vast conform werknemers wens, mits geen zwaarwegende bedrijfsbelangen; collectieve verplichte dagen mogen in CAO."
+
+  - id: vak-005
+    question: "Krijg ik vakantiedagen uitbetaald als ik uit dienst ga?"
+    notes: "Niet-opgenomen vakantiedagen worden bij einde dienstverband uitbetaald."

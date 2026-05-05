@@ -1,0 +1,21 @@
+category: Overuren
+questions:
+  - id: ovu-001
+    question: "Heb ik wettelijk recht op een overurenvergoeding?"
+    notes: "Niet wettelijk; alleen als CAO of contract dit regelt. WML moet wel gemiddeld bereikt worden."
+
+  - id: ovu-002
+    question: "Welke toeslag staat meestal op zaterdaguren in een CAO?"
+    notes: "Veel CAO's: 50% toeslag op zaterdag, 100% op zondag/feestdagen — varieert per sector."
+
+  - id: ovu-003
+    question: "Mag een werkgever overuren verplicht stellen?"
+    notes: "Ja, binnen grenzen Arbeidstijdenwet en redelijkheid; CAO kan beperkingen opleggen."
+
+  - id: ovu-004
+    question: "Hoeveel uur mag ik maximaal werken per week volgens de Arbeidstijdenwet?"
+    notes: "Max 12 uur per dienst, max 60 uur per week, gemiddeld max 48 uur per week over 16 weken."
+
+  - id: ovu-005
+    question: "Kan ik overuren laten compenseren in tijd in plaats van geld?"
+    notes: "Tijd-voor-tijd is mogelijk als CAO/contract dit toestaat; soms inclusief toeslag in tijd."

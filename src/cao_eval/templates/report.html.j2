@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>cao-eval rapport — {{ run_dir }}</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; max-width: 1100px; margin: 2em auto; padding: 0 1em; color: #222; }
+  h1 { margin-bottom: 0.2em; }
+  .meta { color: #666; font-size: 0.9em; margin-bottom: 2em; }
+  .headline { display: flex; gap: 2em; margin: 1.5em 0; }
+  .stat { background: #f4f4f4; padding: 1em 1.5em; border-radius: 6px; }
+  .stat .num { font-size: 2em; font-weight: 600; }
+  .stat .lbl { color: #666; font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.05em; }
+  .correct { color: #1a7a2e; }
+  .deels { color: #b58200; }
+  .fout { color: #b00020; }
+  .error { color: #555; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+  th, td { text-align: left; padding: 0.5em 0.8em; border-bottom: 1px solid #eee; }
+  th { background: #fafafa; }
+  details { margin: 0.5em 0; padding: 0.6em 0.8em; border-left: 3px solid #ccc; background: #fafafa; }
+  details.fout { border-left-color: #b00020; }
+  details.deels { border-left-color: #b58200; }
+  details.correct { border-left-color: #1a7a2e; }
+  details.error { border-left-color: #888; }
+  summary { cursor: pointer; font-weight: 500; }
+  .answer, .uitleg { white-space: pre-wrap; background: white; padding: 0.7em; border-radius: 4px; margin: 0.5em 0; }
+  .label { font-size: 0.8em; color: #666; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0.6em; }
+  ul.gemist { margin: 0.3em 0 0.6em 1.2em; }
+</style>
+</head>
+<body>
+<h1>cao-eval rapport</h1>
+<div class="meta">{{ run_dir }} · {{ summary.total }} vragen · {{ summary.errors }} errors</div>
+
+<div class="headline">
+  <div class="stat"><div class="num correct">{{ summary.overall.correct or 0 }}</div><div class="lbl">correct</div></div>
+  <div class="stat"><div class="num deels">{{ summary.overall.deels or 0 }}</div><div class="lbl">deels</div></div>
+  <div class="stat"><div class="num fout">{{ summary.overall.fout or 0 }}</div><div class="lbl">fout</div></div>
+  <div class="stat"><div class="num error">{{ summary.overall.error or 0 }}</div><div class="lbl">error</div></div>
+</div>
+
+<h2>Per categorie</h2>
+<table>
+  <tr><th>Categorie</th><th class="correct">correct</th><th class="deels">deels</th><th class="fout">fout</th><th class="error">error</th></tr>
+  {% for cat, counts in summary.by_category.items() | sort %}
+  <tr>
+    <td>{{ cat }}</td>
+    <td>{{ counts.correct or 0 }}</td>
+    <td>{{ counts.deels or 0 }}</td>
+    <td>{{ counts.fout or 0 }}</td>
+    <td>{{ counts.error or 0 }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<h2>Vragen</h2>
+{% for r in results_sorted %}
+{% set cls = r.error and 'error' or r.judge.verdict %}
+<details class="{{ cls }}" {% if cls in ('fout','error') %}open{% endif %}>
+  <summary>
+    <strong>[{{ cls }}]</strong> {{ r.question_id }} · {{ r.category }}{% if r.cao %} · {{ r.cao }}{% endif %} — {{ r.question }}
+  </summary>
+  {% if r.error %}
+    <div class="label">Error</div>
+    <div class="answer">{{ r.error }}</div>
+  {% else %}
+    <div class="label">Antwoord cao-expert</div>
+    <div class="answer">{{ r.answer }}</div>
+    <div class="label">Judge-uitleg ({{ r.judge.verdict }}, score {{ r.judge.score }})</div>
+    <div class="uitleg">{{ r.judge.uitleg }}</div>
+    {% if r.judge.gemiste_feiten %}
+    <div class="label">Gemiste / onjuiste feiten</div>
+    <ul class="gemist">{% for f in r.judge.gemiste_feiten %}<li>{{ f }}</li>{% endfor %}</ul>
+    {% endif %}
+  {% endif %}
+</details>
+{% endfor %}
+</body>
+</html>

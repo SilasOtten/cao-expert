@@ -1,0 +1,21 @@
+category: Reiskosten
+questions:
+  - id: rei-001
+    question: "Wat is de fiscaal vrijgestelde kilometervergoeding voor woon-werkverkeer in 2025?"
+    notes: "€0,23 per kilometer (verhoogd in 2024)."
+
+  - id: rei-002
+    question: "Heeft mijn werkgever een wettelijke verplichting om reiskosten te vergoeden?"
+    notes: "Nee, niet wettelijk verplicht; alleen als CAO of contract dit regelt."
+
+  - id: rei-003
+    question: "Mag een werkgever de vergoeding voor woon-werkverkeer onbelast uitbetalen boven €0,23 per kilometer?"
+    notes: "Boven €0,23/km wordt het meerdere belast als loon (of via WKR-vrije ruimte)."
+
+  - id: rei-004
+    question: "Heb ik recht op een thuiswerkvergoeding?"
+    notes: "Niet wettelijk verplicht; fiscaal mag onbelast €2,40 per thuiswerkdag (2025) als CAO/werkgever dit regelt."
+
+  - id: rei-005
+    question: "Kunnen reiskosten voor zakelijke ritten met eigen auto onbelast worden vergoed?"
+    notes: "Ja, tot €0,23 per kilometer onbelast; boven dat bedrag belast tenzij gericht vrijgesteld via WKR."

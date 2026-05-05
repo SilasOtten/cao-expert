@@ -1,0 +1,21 @@
+category: Loon
+questions:
+  - id: loon-001
+    question: "Wat is het wettelijk minimumloon per maand voor een 21-jarige fulltime werknemer in 2025?"
+    notes: "Wettelijk minimumloon (WML) per uur sinds 2024; maandbedrag hangt af van fulltime-uren in de CAO."
+
+  - id: loon-002
+    question: "Hoeveel procent toeslag krijg ik bij een 3-ploegendienst?"
+    notes: "Toeslagen verschillen per CAO; veel CAO's hanteren rond 13-15% voor 3-ploegen."
+
+  - id: loon-003
+    question: "Wanneer wordt het vakantiegeld traditioneel uitbetaald?"
+    notes: "Mei/juni; minimaal 8% van het brutojaarsalaris."
+
+  - id: loon-004
+    question: "Heb ik recht op een eindejaarsuitkering en hoe hoog is die meestal?"
+    notes: "Niet wettelijk verplicht; per CAO. Vaak 1-8,33% (13e maand)."
+
+  - id: loon-005
+    question: "Wat is het verschil tussen een periodiek en een initiële verhoging?"
+    notes: "Periodiek = stap binnen een loonschaal o.b.v. ervaring; initieel = CAO-brede loonsverhoging."

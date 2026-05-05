@@ -1,0 +1,21 @@
+category: Pensioen
+questions:
+  - id: pen-001
+    question: "Wat is een verplicht bedrijfstakpensioenfonds?"
+    notes: "Pensioenfonds dat voor een hele bedrijfstak is verplicht gesteld; deelname is dwingend voor alle werkgevers in die sector."
+
+  - id: pen-002
+    question: "Hoe is de premieverdeling tussen werkgever en werknemer meestal geregeld?"
+    notes: "Per CAO; vaak werkgever 2/3, werknemer 1/3, maar varieert sterk."
+
+  - id: pen-003
+    question: "Wat verandert er door de Wet Toekomst Pensioenen?"
+    notes: "Overgang van uitkeringsovereenkomst naar premieovereenkomst (vlakke premie), uiterlijk 2028."
+
+  - id: pen-004
+    question: "Vanaf welke leeftijd moet ik verplicht pensioen opbouwen volgens een CAO-pensioenregeling?"
+    notes: "Vanaf 2024 verlaagd naar 18 jaar (was 21)."
+
+  - id: pen-005
+    question: "Wat is het verschil tussen een eindloon- en een middelloonregeling?"
+    notes: "Eindloon: pensioen op basis van laatste salaris; middelloon: gemiddelde over loopbaan. Beide zijn uitkeringsovereenkomsten."
